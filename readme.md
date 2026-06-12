@@ -84,6 +84,15 @@ src/
 Base de données
 Nom de la base :
 parking_db
+
+Installation de la base de données
+1. Ouvrir XAMPP et démarrer MYSQL.
+2. Ouvrir phpMyAdmin.
+3. Créer une base de données nommée parking_db.
+4. Importer le fichier parking_db.sql.
+5. Configurer les parametres de connexion dans le projet Java.
+6. Lancer l'application.
+
 Tables principales :
 •	compte
 •	utilisateur
