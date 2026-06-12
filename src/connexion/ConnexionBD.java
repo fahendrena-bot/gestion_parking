@@ -1,0 +1,35 @@
+/*
+ * Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
+ * Click nbfs://nbhost/SystemFileSystem/Templates/Classes/Class.java to edit this template
+ */
+package connexion;
+
+import java.sql.Connection;
+import java.sql.DriverManager;
+
+public class ConnexionBD {
+
+    private static Connection con;
+
+    public static Connection getConnection() {
+
+        try {
+
+            Class.forName("com.mysql.cj.jdbc.Driver");
+
+            con = DriverManager.getConnection(
+                "jdbc:mysql://localhost:3306/parking_db",
+                "root",
+                ""
+            );
+
+            System.out.println("Connexion réussie");
+
+        } catch (Exception e) {
+
+           e.printStackTrace();
+        }
+
+        return con;
+    }
+}
